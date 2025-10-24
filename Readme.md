@@ -4,7 +4,6 @@ This project automatically collects, analyzes, and clusters **company logos** ba
 It downloads logos from the web (via [Clearbit](https://clearbit.com/logo), website scraping, and DuckDuckGo),  
 extracts visual features (pHash, color palette, and ORB descriptors),  
 and groups similar logos using a weighted similarity graph.
-
 ---
 
 ## Features
@@ -82,10 +81,11 @@ The configuration section at the top of the script defines the main parameters:
    - Logo images grouped in folders (`clusters/cluster_i/`)
 
 ---
-
 ## Requirements
 
 Install the required dependencies with:
 
 ```bash
 pip install pandas pillow imagehash numpy opencv-python networkx cairosvg tldextract beautifulsoup4 requests ddgs
+```
+[Read the full project story here.](Story.md)
